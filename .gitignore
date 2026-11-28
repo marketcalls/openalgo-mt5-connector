@@ -1,0 +1,18 @@
+# Compiled MQL5 binaries and MetaEditor logs
+*.ex5
+*.ex4
+*.log
+.compile.lock/
+.compile-*.log
+
+# Old 6-function library, kept locally for reference only
+legacy/
+
+# Release build output
+dist/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
