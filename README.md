@@ -634,6 +634,12 @@ paths. Set `METAEDITOR` to the path of `MetaEditor64.exe` if it is not found.
 - OpenAlgo API documentation: https://docs.openalgo.in/api-documentation/v1
 - OpenAlgo Python SDK: https://github.com/marketcalls/openalgo-python-library
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
